@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/palmshed/sdk/main/.github/assets/thumbnail.png" alt="sdk" width="100%">
+</p>
+
 # palmshed-sdk
 
 Gemini AI client for Python. Text generation, chat, thinking, URL context, image generation, text-to-speech, and deep research.
